@@ -1,0 +1,11 @@
+В этом файле для каждого провайдера могут быть назначены алиасы к именам получателей. 
+например:
+`[telegram]`  
+`ivan=123456789`  
+
+`[email]`  
+`ivan = ivan123456789@mail.ru`  
+`petr = petr@gmail.com`  
+
+`[slack]`  
+`it=T45GH99MM/DFGH89013/DGFHGFHGHgcghnjgh54665ytg`  
